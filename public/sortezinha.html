@@ -101,7 +101,7 @@
   const isSafari = /^((?!chrome|android).)*safari/i.test(navigator.userAgent);
   let quantidadeSortezinha = 0;
 
-  fetch("http://localhost:3000/sortezinha")
+  fetch("https://testeprime.onrender.com/sortezinha")
     .then((response) => response.json())
     .then((data) => {
       quantidadeSortezinha = data.quantidade;
@@ -212,7 +212,7 @@
         document.getElementById("tentarNovamente").style.display = "block";
       }
 
-      fetch("http://localhost:3000/sortezinha", {
+      fetch("https://testeprime.onrender.com/sortezinha", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -307,7 +307,7 @@
   }
 
   function setStatusTrue(){
-    fetch("http://localhost:3000/status", {
+    fetch("https://testeprime.onrender.com/status", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
