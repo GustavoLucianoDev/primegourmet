@@ -1,0 +1,103 @@
+.historico-icon-menu {
+  position: fixed;
+  height: 50px;
+  width: 101px;
+  bottom: 0px;
+  left: 201px;
+  z-index: 2;
+}
+
+#historico-root {
+  background: wheat;
+  z-index: 1;
+  position: absolute;
+  height: 762px;
+  width: 100%;
+}
+
+.nav-icon-override {
+  position: fixed;
+  z-index: 3;
+  pointer-events: none;
+  bottom: 0;
+  width: 330px;
+  left: 35px;
+  display: none;
+}
+
+.nav-hide-back-button {
+  position: absolute;
+  z-index: 9999999;
+  top: 4px;
+  width: 77px;
+  height: 40px;
+  left: 12px;
+  background: #0c0c0e;
+}
+
+/* Fundo escuro */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999999;
+}
+
+/* Caixa do alerta */
+.modal-alert {
+  width: 90%;
+  max-width: 320px;
+  background: #121212;
+  color: #fff;
+  border-radius: 12px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  animation: modalFadeIn 0.3s ease;
+}
+
+/* Título */
+.modal-alert h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  color: #ffb300;
+}
+
+/* Texto */
+.modal-alert p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* Botão */
+.modal-alert button {
+  background: #ffb300;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.modal-alert button:hover {
+  background: #ffc83d;
+}
+
+/* Animação */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
